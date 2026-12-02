@@ -1,16 +1,13 @@
-## Hi there 👋
+CS undergraduate focused on application security, protocol parsing, and systems programming.
 
-<!--
-**yusufaksin/yusufaksin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Projects
 
-Here are some ideas to get you started:
+| Project | Focus | Highlights |
+|---|---|---|
+| **[CoseLimbo](https://github.com/yusufaksin/coselimbo)** | CBOR / COSE / WebAuthn | Differential conformance harness & deterministic fuzzer (110 vectors, 16 Go/Node adapters). [Live scorecard](https://coselimbo.aksin.dev). |
+| **[routeproof](https://github.com/yusufaksin/routeproof)** | Nginx & Next.js | Pure-Go DFA-based static analyzer that synthesizes shortest auth-bypass and alias-traversal witness URLs. |
+| **[uriarghunt](https://github.com/yusufaksin/uriarghunt)** | Windows Internals | Read-only Windows CLI auditing custom URI protocol handlers, `CommandLineToArgvW` splits, PE targets, and Electron Fuses. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Links
+- Live Scorecard: https://coselimbo.aksin.dev
+- LinkedIn: https://www.linkedin.com/in/yusufaksin
